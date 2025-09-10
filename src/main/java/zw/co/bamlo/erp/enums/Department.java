@@ -1,0 +1,22 @@
+package zw.co.bamlo.erp.enums;
+
+public enum Department {
+    HR,
+    SALES,
+    MARKETING,
+    IT,
+    FINANCE,
+    OPERATIONS,
+    CUSTOMER_SERVICE,
+    RESEARCH_AND_DEVELOPMENT,
+    LEGAL,
+    ADMINISTRATION,
+    PROCUREMENT,
+    PRODUCTION,
+    QUALITY_ASSURANCE,
+    LOGISTICS,
+    PUBLIC_RELATIONS,
+    STRATEGY,
+    PROJECT_MANAGEMENT,
+    TRAINING_AND_DEVELOPMENT,
+}
