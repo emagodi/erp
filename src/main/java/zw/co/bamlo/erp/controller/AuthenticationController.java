@@ -41,7 +41,7 @@ import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 
 
-@Tag(name = "AUTHENTICATION", description = "The Authentication APIs. Contains operations like login, logout, refresh-token etc.")
+@Tag(name = "Authentication APIs", description = "The Authentication APIs. Contains operations like login, logout, refresh-token etc.")
 @RestController
 @RequestMapping("/api/v1/auth")
 @SecurityRequirements() /*

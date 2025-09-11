@@ -22,7 +22,7 @@ import java.util.Objects;
 import java.util.Optional;
 import java.util.Random;
 
-@Tag(name = "PASSWORD RESET", description = "These are endpoints for the process to reset password")
+@Tag(name = "Password Rest", description = "Endpoints for handling password reset functionality")
 @RestController
 @RequiredArgsConstructor
 @RequestMapping("/forgotPassword")
