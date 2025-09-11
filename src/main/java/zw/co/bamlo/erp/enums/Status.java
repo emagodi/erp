@@ -9,6 +9,6 @@ public enum Status {
     APPROVED,
     REJECTED,
     ACTIVE,
-    PAID;
+    PAID
 
 }

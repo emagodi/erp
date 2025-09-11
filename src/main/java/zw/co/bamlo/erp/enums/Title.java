@@ -6,5 +6,5 @@ public enum Title {
     MRS,
     MS,
     DR,
-    PROF;
+    PROF
 }
