@@ -11,8 +11,10 @@ import zw.co.bamlo.erp.enums.Department;
 import zw.co.bamlo.erp.enums.Role;
 import zw.co.bamlo.erp.enums.Title;
 
+
 import java.time.LocalDateTime;
 import java.util.Collection;
+import java.util.List;
 
 
 @Builder
@@ -59,6 +61,9 @@ public class User implements UserDetails { // make our app User a spring securit
 
     private String otp;
     private LocalDateTime otpExpiry;
+
+    @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    private List<BOQ> boqs;
 
     // we should return a list of roles
     @Override
